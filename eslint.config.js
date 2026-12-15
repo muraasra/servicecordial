@@ -7,7 +7,7 @@ import { defineConfig, globalIgnores } from 'eslint/config'
 export default defineConfig([
   globalIgnores(['dist']),
   {
-    files: ['**/*.{js,jsx}'],
+    files: ['**/*.{js,jsx,mjs}'],
     extends: [
       js.configs.recommended,
       reactHooks.configs.flat.recommended,
@@ -23,7 +23,13 @@ export default defineConfig([
       },
     },
     rules: {
-      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
+      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]', argsIgnorePattern: '^[A-Z_]' }],
+      // les fichiers de contexte exportent aussi leurs hooks (useTheme, useContent…)
+      'react-refresh/only-export-components': 'warn',
     },
+  },
+  {
+    files: ['netlify/**/*.mjs', 'scripts/**/*.mjs'],
+    languageOptions: { globals: globals.node },
   },
 ])
