@@ -1,13 +1,77 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>service</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Service Cordial — Surprises, packs cadeaux & décoration d’événements</title>
+    <meta name="description" content="Service Cordial met en scène vos émotions : surprises personnalisées, packs amour, anniversaire, baptême et compositions sur mesure. Réponse sous 24h, 7j/7." />
+    <meta name="theme-color" content="#0B1220" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Partage réseaux sociaux (Facebook, TikTok, WhatsApp…) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Service Cordial" />
+    <meta property="og:title" content="Service Cordial — Offrez plus qu’un cadeau, offrez une surprise" />
+    <meta property="og:description" content="Surprises personnalisées, packs cadeaux et mises en scène élégantes pour vos moments importants." />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Pré-chargement de l'image affichée avant la vidéo d'accueil (LCP) -->
+    <link rel="preload" as="image" href="/media/hero-video-poster.jpg" fetchpriority="high" />
+
+    <!-- Applique le thème avant le premier rendu : pas de flash clair/sombre -->
+    <script>
+      (function () {
+        try {
+          var s = localStorage.getItem('theme');
+          var d = s ? s === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.classList.toggle('dark', d);
+          document.documentElement.style.colorScheme = d ? 'dark' : 'light';
+        } catch (e) {}
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Service Cordial",
+        "description": "Surprises personnalisées, packs cadeaux (amour, anniversaire, baptême) et décoration d'événements.",
+        "email": "servicecordiale@gmail.com",
+        "telephone": ["+15145743785", "+237686353524"],
+        "image": "/og-image.jpg",
+        "logo": "/icon-512.png",
+        "openingHours": "Mo-Su 00:00-23:59",
+        "sameAs": ["https://www.facebook.com/share/19tSRm6SgN/"]
+      }
+    </script>
   </head>
   <body>
+    <!--
+      Formulaire « fantôme » : Netlify détecte les formulaires dans le HTML statique
+      au moment du déploiement. Le formulaire React étant rendu côté client, cette
+      copie cachée est indispensable pour que les envois soient bien reçus.
+    -->
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="email" />
+      <input name="phone" />
+      <select name="pack"><option></option></select>
+      <input name="date" />
+      <textarea name="message"></textarea>
+    </form>
+
+    <noscript>
+      <p style="padding:2rem;font-family:sans-serif;text-align:center">
+        Service Cordial — surprises personnalisées. Contact : servicecordiale@gmail.com · +1 514 574 3785 · +237 686 35 35 24
+      </p>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

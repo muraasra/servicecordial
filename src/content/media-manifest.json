@@ -1,0 +1,180 @@
+{
+  "images": {
+    "hero-float-1": {
+      "widths": [
+        400,
+        800
+      ],
+      "fallback": 800,
+      "ratio": 1.5,
+      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAwCdASoYABAAPu1qrU8ppiQiMAgBMB2JYwC7ABhwib3wgF8XgAD+2nbHczHnG62P/KbjLBsakzl6tDR3HsDFk8FfvV3y74IM9jYWUUMwghvSiYKG2QSBhYAAAA=="
+    },
+    "hero-float-2": {
+      "widths": [
+        400,
+        800
+      ],
+      "fallback": 800,
+      "ratio": 1.5002,
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoYABAAPu1mqk4ppaOiMAgBMB2JZQC7MoAB+5Yyw/lauIL7L2AA/oFNO+svXuT6gOcWTqEVNZTPad14yZ5tuZg1/qeM2RsrAfQTwG7VeoF2aFmnrxN+AAAA"
+    },
+    "hero-float-3": {
+      "widths": [
+        400,
+        800
+      ],
+      "fallback": 800,
+      "ratio": 1.5,
+      "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JYwC7ACGsEdL8l/IKMAD9zqjYpqOVwH9/KI70cSCwG+bEzGRbYlSJYMYAjF49F7tRydd5a0AAAA=="
+    },
+    "mission-anniversaire": {
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "fallback": 960,
+      "ratio": 0.6666,
+      "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAAAwBgCdASoYACQAPu1srk8ppiSiKrgMATAdiUAVhmcoaVSVzFsE3QHCrrdSRCks4K3MuEekz74u2iqgAP7nbhYV68n01S7hzDiLDjLWyEgc91IKuA/ERw/96K9azuV0YFv8r2f301l16avXww5PgpE85UzW0iTJDmGYYmS8eFqSAeTZU5C55VbqEWqD1vupMrRWWC/vCjFoLhTQZj5AxXlvQqkwRbYD8dbNa6F2Xw4w6S5ChNAAAA=="
+    },
+    "mission-romantique": {
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "fallback": 960,
+      "ratio": 0.8,
+      "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACQBACdASoYAB4APu1gqE6ppSOiMBgMATAdiUAVgAuF7c26NmZaTdT7JZPxD4AA/uVn5QqEsj0W5Jcf9VptQ29y0VgFk8DLhTk/JX2drF70DaY0gSqPn9LmLgr9/jwRLZvZaUnuvTx4y1hc3Ve00wQfHblV8aFpsBYAAA=="
+    },
+    "mission-remerciements": {
+      "widths": [
+        480,
+        960,
+        1200
+      ],
+      "fallback": 960,
+      "ratio": 1.5,
+      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABwAwCdASoYABAAPu1krU6ppaSiMAgBMB2JZQCdAB10Q8VcYgAA+psYKm0nAFEgX2U80LTCvZE7LWAoxD7G9wrD4kyclRVlDAFQ/W4h26giwTDg5NAAAA=="
+    },
+    "pack-amour": {
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "fallback": 800,
+      "ratio": 1.5,
+      "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JaACdMoACtWOpFHiS6ShGGNjLaAD+w/nAjTJ3ZKUYRFCezlEBLd+HWrsfD15V2RNp8dGtax+jUdXwCRwmF+tx2ZD0yNsrMHszNg6J9oufrTl0L6+gAA=="
+    },
+    "pack-amour-revisite": {
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "fallback": 800,
+      "ratio": 1.5,
+      "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoYABAAPu1kqU2ppaOiMAgBMB2JbACdABnqDK+6Eix8nuehgAD+3ux9ud64jUYsP7n+i91njc15ogoXHrxGGjQa3fzTkY6e/GiHbF2LWuYWsT5NaZGZkXF6+UqA2YlEh4uT9f/+gcAAAA=="
+    },
+    "pack-anniversaire": {
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "fallback": 800,
+      "ratio": 1.5,
+      "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoYABAAPu1mq04ppaQiMAgBMB2JZACdAB55xN+nF1VhxbSiAADhtmAPN3r2QrC3x+Y1B21HicU70ixb6WCyY3ZuC5+T0eWB3TG80wAYAcceK5NO8zZDDU3UAAA="
+    },
+    "pack-bapteme": {
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "fallback": 800,
+      "ratio": 1.5,
+      "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOmUAAJOIQYI1gAAPXxjaDOQBAwW3ht7rG6EUOyqxe8lD6KzbUBaY3JtwP0CGO7Vv6hyf6R964bPSy/Xcu03GAAAA=="
+    },
+    "pack-compose": {
+      "widths": [
+        400,
+        800,
+        1200
+      ],
+      "fallback": 800,
+      "ratio": 1.5,
+      "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoYABAAPu1iqk4ppaQiMAgBMB2JbACdMoADgWfQE/hKBjr0AAD97S2H4VPyQ6hLK0XF6XA69Cs78IvUBwknmx1yJKIr0GN6tOBfJ/HYsLQFEdcjGuKzJAS88D1X/wPrSjor+01DoFWrYPuQAAA="
+    },
+    "galerie-1": {
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "fallback": 960,
+      "ratio": 0.8,
+      "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACQBACdASoYAB4APu1gqE6ppSOiMBgMATAdiUAVgAuF7c26NmZaTdT7JZPxD4AA/uVn5QqEsj0W5Jcf9VptQ29y0VgFk8DLhTk/JX2drF70DaY0gSqPn9LmLgr9/jwRLZvZaUnuvTx4y1hc3Ve00wQfHblV8aFpsBYAAA=="
+    },
+    "galerie-2": {
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "fallback": 960,
+      "ratio": 1.5002,
+      "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoYABAAPu1iqk2ppaQiMAgBMB2JZQDIt8ACpzhuj5+FZCWAAP7tXMVhtfubjMqa9N7S4VPv2OLvZxeLhdUMHy18ao4VIrEkmYCz7K+4vtgX46LiafchPHEfYWedJneeDaa2MgL8AAA="
+    },
+    "galerie-3": {
+      "widths": [
+        480,
+        960,
+        1560
+      ],
+      "fallback": 960,
+      "ratio": 1.5,
+      "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOgBDpxVodOJ3N3p4AA/ddmjBd2L6Q+XnfIa1mVRAC0a3lmgGvTM973XJSSsL6bO7wyczOvXYqt7QAAAA=="
+    },
+    "galerie-4": {
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "fallback": 960,
+      "ratio": 1.4992,
+      "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQBACdASoYABAAPu1yrU+pp6QiMAgBMB2JZgCdMoR4GB61SCq6VRugAAD+jSHX1XWv6BzTb1ccof3Aj6hUYn2KZAjPLs9nqWfVVdAMCbqudgAA"
+    },
+    "galerie-5": {
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "fallback": 960,
+      "ratio": 1.4999,
+      "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoYABAAPu1iqk2ppaQiMAgBMB2JZQC7ABulLZBiPY0r+b1T3sAA/vMloS9tAVKOlNJ2ORs//PqaXM128oOTykZKK5upNMBNadV6wxJx1fK8QkQJNKWCwAAA"
+    },
+    "galerie-6": {
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "fallback": 960,
+      "ratio": 0.6666,
+      "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACQBgCdASoYACQAPu1eqE2ppSQiNVgIATAdiUAWHYitNreIdV2XgJcYTCms0b2f6SlVn+U7QTRqAlEHM6IAAP72jHja3koXkcKNDc0Y4ZmsIt/7eflr2rdFp/lWaLMhFTBJb4osJn/jv+O+LNua25AKtJkZ6ju0CeAW8R3UWgLEUueWLQ7OyFGQfjlCb2R5iKIDKPHXPWopr8ZZqyDmIVMbQAA="
+    }
+  },
+  "videos": {
+    "hero-video": {
+      "sources": [
+        "hero-video-480.mp4",
+        "hero-video-720.mp4"
+      ],
+      "poster": "hero-video-poster.jpg"
+    }
+  }
+}
